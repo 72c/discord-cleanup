@@ -1,0 +1,18 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Packed builds (zip the folder for a release; don't commit it)
+*.zip
+*.crx
+*.pem
+
+# Local tooling
+node_modules/
+.claude/settings.local.json

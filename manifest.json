@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Discord Cleanup",
+  "version": "5.0.0",
+  "homepage_url": "https://evade.tax",
+  "description": "Bulk leave Discord servers, prune friends, clear your DMs and delete your own messages — paced to stay inside rate limits.",
+  "permissions": ["storage", "webRequest", "tabs"],
+  "host_permissions": ["https://discord.com/*"],
+  "background": {
+    "service_worker": "src/bg/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Discord Cleanup",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "48": "assets/icon48.png",
+      "128": "assets/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  }
+}
